@@ -48,7 +48,75 @@ const news = [
 ========================================================= */
 
 const publications = [
+     /* -------------------------------------------------------
+     ERST — ICLR 2027
+  ------------------------------------------------------- */
+  {
+    title: "ERST: Learning Interaction from Entity Replacement in Spatiotemporal Forecasting",
 
+    venue: "ICLR 2027 — Accepted",
+
+    year: 2027,
+    selected: true,
+
+    authors: "Giseong Hong, Botambu Collins, Jin-Taek Seong",
+
+    tldr: "Learns interactions by measuring collective responses to individual entity replacement.",
+
+    abstract: "ERST introduces a response-based perspective on interaction learning in spatiotemporal forecasting. By replacing an individual entity representation with a learned reference while preserving the remaining entities and aggregation function, ERST captures state-relative interaction responses and incorporates them into forecasting.",
+
+    links: [
+      {
+        label: "Paper",
+        url: "https://openreview.net/forum?id=zYOvvFVRHV"
+      },
+      {
+        label: "PDF",
+        url: "https://openreview.net/pdf?id=zYOvvFVRHV"
+      },
+      {
+        label: "Code",
+        url: "https://github.com/D-AI-network/ERST"
+      }
+    ]
+
+  },
+
+  /* -------------------------------------------------------
+     PopField — AAAI 2027
+  ------------------------------------------------------- */
+  {
+    title: "PopField: Population-Mediated Interaction for Spatiotemporal Traffic Forecasting",
+
+    venue: "AAAI 2027 — Accepted",
+
+    year: 2027,
+    selected: true,
+
+    authors: "Giseong Hong, Botambu Collins, Park Ji Eun, Jin-Taek Seong",
+
+    tldr: "Models spatiotemporal interactions through a shared population state without explicit pairwise relations.",
+
+    abstract: "PopField introduces a population-mediated interaction framework for spatiotemporal traffic forecasting. Instead of explicitly modeling pairwise relations, PopField constructs a shared population state and incorporates it into individual entity updates through input-level and feature-level modulation, enabling effective and efficient interaction learning.",
+
+    links: [
+      {
+        label: "Paper",
+        url: "https://openreview.net/forum?id=EIbBuNnz37"
+      },
+      {
+        label: "PDF",
+        url: "https://openreview.net/pdf?id=EIbBuNnz37"
+      },
+      {
+        label: "Code",
+        url: "https://github.com/D-AI-network/acpop"
+      }
+    ]
+
+  },
+
+   
   /* -------------------------------------------------------
      BPR-Net — CIKM 2026
   ------------------------------------------------------- */
