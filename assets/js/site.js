@@ -11,7 +11,11 @@ const news = [
   {
     date: "Dec 2026",
     text: "Our paper PopField has been accepted to AAAI 2027."
-  }, 
+  },
+  {
+   date: "Nov 2026",
+   text: "Our paper SPEC-Net has been accepted to IEEE Transactions on Mobile Computing (TMC)."
+  },
   {
     date: "Sep 2026",
     text: "Received the Creative Research Award at the K-DS Academic Conference for research in spatiotemporal forecasting."
@@ -134,8 +138,7 @@ const publications = [
 
     abstract: "BPR-Net models temporal responses at frequency-bin resolution and connects them to spatial units using prototype-based routing. The design links temporal behavior with spatial relation learning for spatiotemporal forecasting.",
 
-    
-   image: "assets/img/bprnet.svg",
+
    
    links: [
      {
@@ -161,20 +164,22 @@ const publications = [
   {
     title: "SPEC-Net: Mobile Traffic Forecasting via Spectral Frequency Encoding and Prototype Alignment",
 
-    venue: "IEEE Transactions on Mobile Computing — Under Review (Revision 1)",
+    venue: "IEEE Transactions on Mobile Computing — Accepted",
 
     year: 2026,
     selected: true,
 
-    authors: "Giseong Hong, Botambu Collins, Jin-Taek Seong",
+    authors: "Giseong Hong, Jin-Taek Seong",
 
     tldr: "Combines spectral frequency encoding with prototype alignment for mobile traffic forecasting.",
 
     abstract: "SPEC-Net investigates spectral representations and prototype alignment to model mobile traffic demand patterns across time and spatial units.",
 
-    image: "assets/img/specnet.svg",
-
     links: [
+      {
+        label: "Paper",
+        url: "https://doi.org/10.1109/TMC.2026.3757874"
+      },
       {
         label: "Code",
         url: "https://github.com/D-AI-network/spectranet"
