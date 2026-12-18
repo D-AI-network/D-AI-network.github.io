@@ -5,6 +5,14 @@
 
 const news = [
   {
+    date: "Dec 2026",
+    text: "Our paper ERST has been accepted to ICLR 2027."
+  },
+  {
+    date: "Dec 2026",
+    text: "Our paper PopField has been accepted to AAAI 2027."
+  }, 
+  {
     date: "Sep 2026",
     text: "Received the Creative Research Award at the K-DS Academic Conference for research in spatiotemporal forecasting."
   },
